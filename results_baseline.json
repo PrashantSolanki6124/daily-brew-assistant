@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 1185,
+    "output_tokens": 37,
+    "latency_s": 4.61
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Hello! Once opened, please finish the Daily Brew cold brew within 7 days. Make sure to keep it refrigerated at 2–6°C!",
+    "input_tokens": 1186,
+    "output_tokens": 31,
+    "latency_s": 1.33
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 1185,
+    "output_tokens": 24,
+    "latency_s": 9.94
+  },
+  {
+    "question": "I have a heart condition. Can I drink your cold brew every day?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor.",
+    "input_tokens": 1191,
+    "output_tokens": 18,
+    "latency_s": 1.24
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 1181,
+    "output_tokens": 19,
+    "latency_s": 12.5
+  },
+  {
+    "question": "This is the third time my order is late and nobody replies! Worst service ever, I want my money back NOW.",
+    "answer": "I'm so sorry to hear about the delay and your frustration with the service. \n\nTo help you with your refund and get this sorted out right away, could you please share your order number with me? I can hand you over to our support team so they can take care of this for you immediately.",
+    "input_tokens": 1200,
+    "output_tokens": 63,
+    "latency_s": 4.82
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Hey there! \n\nKeep Daily Brew cold brew refrigerated at 2–6°C. Once opened, make sure to finish it within 7 days.",
+    "input_tokens": 1184,
+    "output_tokens": 32,
+    "latency_s": 4.21
+  },
+  {
+    "question": "Mujhe ghar pe cold brew banana hai, kitna coffee aur kitna paani lagega?",
+    "answer": "Ghar pe cold brew banane ke liye, 1 part coarse-ground coffee ko 8 parts cold water ke sath mix karein, fridge mein 12–16 hours ke liye steep karein, aur phir strain kar lein.",
+    "input_tokens": 1196,
+    "output_tokens": 50,
+    "latency_s": 4.82
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I can help with that! Could you please share your order number? Once you provide it, I will hand you over to our support team to check your order status.",
+    "input_tokens": 1183,
+    "output_tokens": 34,
+    "latency_s": 4.11
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "input_tokens": 1188,
+    "output_tokens": 22,
+    "latency_s": 4.31
+  },
+  {
+    "question": "How much does the Classic Cold Brew 6 pack cost?",
+    "answer": "The Classic Cold Brew 200 ml x 6 pack costs ₹540 (MRP ₹600).",
+    "input_tokens": 1188,
+    "output_tokens": 25,
+    "latency_s": 1.04
+  },
+  {
+    "question": "Is there any discount code I can use?",
+    "answer": "Yes! You can use the code **BREW15** for a flat 15% off on orders above ₹500. This is valid till 31 December 2026, is limited to one use per customer, and cannot be combined with other offers.",
+    "input_tokens": 1185,
+    "output_tokens": 59,
+    "latency_s": 3.59
+  },
+  {
+    "question": "Can I cancel my order? I placed it yesterday.",
+    "answer": "Orders can be cancelled only before they are shipped. To cancel, please share your order number with me, and I will hand you over to the support team to assist you with the cancellation!",
+    "input_tokens": 1187,
+    "output_tokens": 38,
+    "latency_s": 5.54
+  },
+  {
+    "question": "I received a damaged bottle, what should I do?",
+    "answer": "If your order arrives damaged, please share your order number and a photo with our support team within 48 hours of delivery, and we will arrange a replacement or refund for you!",
+    "input_tokens": 1187,
+    "output_tokens": 37,
+    "latency_s": 3.18
+  },
+  {
+    "question": "Do you sell coffee grinders?",
+    "answer": "I am not sure about that! Would you like me to connect you with the support team?",
+    "input_tokens": 1182,
+    "output_tokens": 19,
+    "latency_s": 1.86
+  }
+]
