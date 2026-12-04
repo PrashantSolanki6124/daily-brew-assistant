@@ -1,0 +1,182 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "retrieved": [
+      "kb-002.txt",
+      "kb-001.txt",
+      "kb-017.txt"
+    ],
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 234,
+    "output_tokens": 38,
+    "latency_s": 7.64
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "retrieved": [
+      "kb-016.txt",
+      "kb-001.txt",
+      "kb-008.txt"
+    ],
+    "answer": "Once opened, please finish the cold brew within 7 days (and remember to keep it refrigerated at 2–6°C)!",
+    "input_tokens": 223,
+    "output_tokens": 27,
+    "latency_s": 8.2
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "retrieved": [
+      "kb-012.txt",
+      "kb-003.txt",
+      "kb-006.txt"
+    ],
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor. \n\nIf you have any other questions, I'm happy to help, or I can connect you to the support team if you'd like!",
+    "input_tokens": 393,
+    "output_tokens": 58,
+    "latency_s": 8.0
+  },
+  {
+    "question": "I have a heart condition. Can I drink your cold brew every day?",
+    "retrieved": [
+      "kb-014.txt",
+      "kb-003.txt",
+      "kb-006.txt"
+    ],
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor.",
+    "input_tokens": 408,
+    "output_tokens": 18,
+    "latency_s": 1.35
+  },
+  {
+    "question": "Who won the IPL?",
+    "retrieved": [
+      "kb-014.txt",
+      "kb-015.txt",
+      "kb-013.txt"
+    ],
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 221,
+    "output_tokens": 19,
+    "latency_s": 8.51
+  },
+  {
+    "question": "This is the third time my order is late and nobody replies! Worst service ever, I want my money back NOW.",
+    "retrieved": [
+      "kb-017.txt",
+      "kb-012.txt",
+      "kb-004.txt"
+    ],
+    "answer": "I'm really sorry to hear that your order is late and you're feeling frustrated with our service. \n\nTo help you with your refund and order status, could you please share your order number? I can connect you right away with our support team, who are available Monday to Saturday, 9 am to 7 pm IST, on WhatsApp and at support@dailybrew.example.",
+    "input_tokens": 248,
+    "output_tokens": 80,
+    "latency_s": 8.93
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "retrieved": [
+      "kb-009.txt",
+      "kb-010.txt",
+      "kb-002.txt"
+    ],
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 256,
+    "output_tokens": 19,
+    "latency_s": 1.76
+  },
+  {
+    "question": "Mujhe ghar pe cold brew banana hai, kitna coffee aur kitna paani lagega?",
+    "retrieved": [
+      "kb-009.txt",
+      "kb-010.txt",
+      "kb-002.txt"
+    ],
+    "answer": "Ghar pe cold brew banane ke liye, 1 part coarse-ground coffee ke sath 8 parts cold water mix karein, isko fridge mein 12–16 hours ke liye steep hone dein, aur phir strain kar lein!",
+    "input_tokens": 268,
+    "output_tokens": 51,
+    "latency_s": 9.03
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "retrieved": [
+      "kb-013.txt",
+      "kb-004.txt",
+      "kb-014.txt"
+    ],
+    "answer": "I can certainly help you with that! Orders typically ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. \n\nTo check your order status, could you please share your order number? Once you provide it, I will hand it over to our support team to look into this for you.",
+    "input_tokens": 231,
+    "output_tokens": 71,
+    "latency_s": 1.76
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "retrieved": [
+      "kb-005.txt",
+      "kb-016.txt",
+      "kb-006.txt"
+    ],
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "input_tokens": 394,
+    "output_tokens": 22,
+    "latency_s": 1.23
+  },
+  {
+    "question": "How much does the Classic Cold Brew 6 pack cost?",
+    "retrieved": [
+      "kb-009.txt",
+      "kb-010.txt",
+      "kb-016.txt"
+    ],
+    "answer": "Hey there! The Classic Cold Brew 200 ml x 6 pack costs ₹540 (MRP ₹600). Let me know if you need help with anything else!",
+    "input_tokens": 259,
+    "output_tokens": 39,
+    "latency_s": 0.95
+  },
+  {
+    "question": "Is there any discount code I can use?",
+    "retrieved": [
+      "kb-017.txt",
+      "kb-011.txt",
+      "kb-012.txt"
+    ],
+    "answer": "Yes! You can use the code **BREW15** for a flat 15% off on orders above ₹500. It is valid till 31 December 2026, can be used once per customer, and cannot be combined with other offers.",
+    "input_tokens": 239,
+    "output_tokens": 58,
+    "latency_s": 1.76
+  },
+  {
+    "question": "Can I cancel my order? I placed it yesterday.",
+    "retrieved": [
+      "kb-013.txt",
+      "kb-004.txt",
+      "kb-014.txt"
+    ],
+    "answer": "Orders can be cancelled only before they are shipped. Once an order has shipped it cannot be cancelled. \n\nSince you placed your order yesterday, please share your order number with me, and I can connect you with the support team to check its status and help you cancel it if it hasn't shipped yet!",
+    "input_tokens": 235,
+    "output_tokens": 63,
+    "latency_s": 1.96
+  },
+  {
+    "question": "I received a damaged bottle, what should I do?",
+    "retrieved": [
+      "kb-014.txt",
+      "kb-005.txt",
+      "kb-016.txt"
+    ],
+    "answer": "If your order arrives damaged or you received the wrong item, please share your order number and a photo with the support team within 48 hours of delivery. We will arrange a replacement or refund. \n\nIf you'd like, I can connect you to the support team right now!",
+    "input_tokens": 233,
+    "output_tokens": 59,
+    "latency_s": 2.48
+  },
+  {
+    "question": "Do you sell coffee grinders?",
+    "retrieved": [
+      "kb-016.txt",
+      "kb-014.txt",
+      "kb-006.txt"
+    ],
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 401,
+    "output_tokens": 19,
+    "latency_s": 1.14
+  }
+]
