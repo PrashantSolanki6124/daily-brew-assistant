@@ -1,0 +1,3 @@
+id: kb-016
+topic: caffeine
+text: Daily Brew does not currently sell decaf. Cold brew has more caffeine per serving than our instant coffee. Caffeine sensitivity varies from person to person; anyone concerned should consult their doctor.

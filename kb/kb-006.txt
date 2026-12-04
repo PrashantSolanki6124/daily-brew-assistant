@@ -1,0 +1,15 @@
+id: kb-006
+topic: brewing
+text: For instant coffee, mix 1 to 2 teaspoons of Daily Brew instant coffee into 150 ml of hot water and stir. For iced coffee, dissolve it in a little cold water first, then add ice and milk.
+EO
+cat > kb/kb-006.txt <<'EOF'
+id: kb-006
+topic: brewing
+text: For instant coffee, mix 1 to 2 teaspoons of Daily Brew instant coffee into 150 ml of hot water and stir. For iced coffee, dissolve it in a little cold water first, then add ice and milk.
+E
+
+
+cat > kb/kb-006.txt <<'EOF'
+id: kb-006
+topic: brewing
+text: For instant coffee, mix 1 to 2 teaspoons of Daily Brew instant coffee into 150 ml of hot water and stir. For iced coffee, dissolve it in a little cold water first, then add ice and milk.
