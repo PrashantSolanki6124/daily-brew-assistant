@@ -1,0 +1,27 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876510238,2026-11-25T09:00:00,email,where is my order??,open
+T504,9876510238,2026-11-25T16:00:00,whatsapp,Tracking link not updating since 3 days,open
+T505,9876510102,2026-11-26T00:00:00,whatsapp,where is my order??,open
+T506,9876510102,2026-11-26T08:00:00,email,Tracking link not updating since 3 days,open
+T507,9876510487,2026-11-26T00:00:00,whatsapp,where is my order??,open
+T508,9876510292,2026-11-24T11:00:00,whatsapp,Please deliver before weekend,open
+T509,9876510587,2026-11-24T03:00:00,email,Need invoice and delivery update,closed
+T510,9876510427,2026-11-24T15:00:00,email,Need invoice and delivery update,closed
+T511,9876510296,2026-11-26T02:00:00,whatsapp,Tracking link not updating since 3 days,open
+T512,9876510291,2026-11-25T23:00:00,whatsapp,where is my order??,closed
+T513,9876510137,2026-11-25T11:00:00,whatsapp,Tracking link not updating since 3 days,open
+T514,9876510338,2026-11-24T06:00:00,whatsapp,where is my order??,closed
+T515,9876510014,2026-11-24T23:00:00,whatsapp,Please deliver before weekend,closed
+T516,9876510179,2026-11-24T07:00:00,whatsapp,Tracking link not updating since 3 days,open
+T517,9876510527,2026-11-24T05:00:00,email,where is my order??,closed
+T518,9876510488,2026-11-24T04:00:00,whatsapp,Need invoice and delivery update,closed
+T519,9876510273,2026-11-24T11:00:00,whatsapp,where is my order??,open
+T520,9876510368,2026-11-24T06:00:00,email,I haven't received my package yet,closed
+T521,9876510415,2026-11-23T15:00:00,whatsapp,Please deliver before weekend,closed
+T522,9876510302,2026-11-24T10:00:00,email,Tracking link not updating since 3 days,open
+T523,9876510156,2026-11-26T06:00:00,email,I haven't received my package yet,open
+T524,9876510482,2026-11-24T21:00:00,email,Please deliver before weekend,closed
+T525,9876510610,2026-11-24T01:00:00,email,Please deliver before weekend,open
+T526,9876510577,2026-11-24T06:00:00,email,Tracking link not updating since 3 days,open
